@@ -1,0 +1,16 @@
+Unique ID,Age,Gender,Which Title Fits You Best,Favorite Programming Language,Current Yearly Salary,Industry,Country,Work-Life Balance,Salary Happiness,Browser,Referer
+1,25,Male,Data Analyst (Entry),Python:Advanced,50k-70k,IT - Services,India (Asia),7,6,Chrome,LinkedIn
+2,30,Female,Data Scientist (Senior),R:Intermediate,120k+,Healthcare - Analytics,USA (North America),6,7,Chrome,LinkedIn
+3,28,Female,Data Engineer (Mid),Python:Advanced,80k-100k,Finance - Banking,India (Asia),8,7,Chrome,LinkedIn
+4,35,Male,BI Developer (Junior),SQL:Beginner,45k-60k,Retail - BI,UK (Europe),7,6,Chrome,LinkedIn
+5,40,Male,ML Engineer (Senior),Python:Advanced,150k+,Technology - AI,USA (North America),5,8,Chrome,LinkedIn
+6,29,Female,Data Analyst (Mid),SQL:Intermediate,65k-85k,IT - Consulting,India (Asia),8,7,Chrome,LinkedIn
+7,33,Male,Data Scientist (Entry),Python:Beginner,55k-75k,Education - Research,Canada (North America),7,6,Chrome,LinkedIn
+8,27,Female,BI Analyst (Junior),Excel:Beginner,40k-50k,Retail - Sales,India (Asia),9,7,Chrome,LinkedIn
+9,45,Male,Data Engineer (Senior),Python:Advanced,130k+,Technology - Cloud,USA (North America),6,8,Chrome,LinkedIn
+10,38,Female,ML Engineer (Mid),R:Advanced,90k-110k,Finance - Investment,UK (Europe),7,7,Chrome,LinkedIn
+11,31,Male,Data Analyst (Senior),SQL:Advanced,100k+,IT - Software,Canada (North America),6,7,Chrome,LinkedIn
+12,26,Female,Data Scientist (Junior),Python:Beginner,45k-55k,Education - Training,India (Asia),8,6,Chrome,LinkedIn
+13,34,Male,BI Developer (Mid),SQL:Intermediate,70k-90k,Retail - Operations,UK (Europe),7,7,Chrome,LinkedIn
+14,42,Male,Data Engineer (Lead),Python:Advanced,160k+,Technology - Data,USA (North America),5,8,Chrome,LinkedIn
+15,36,Female,ML Engineer (Junior),Excel:Beginner,50k-65k,Healthcare - Reporting,India (Asia),9,6,Chrome,LinkedIn
